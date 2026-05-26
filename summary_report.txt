@@ -1,0 +1,12 @@
+
+Netflix / Media Dataset EDA Summary
+
+1. Movies are more common than TV Shows.
+
+2. Netflix content increased rapidly after 2015.
+
+3. Drama and International Movies are among the top genres.
+
+4. Most movies have runtimes between 80 and 120 minutes.
+
+5. Recent years contain the highest amount of Netflix content.
